@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Деталі мотоцикла: Honda CBR1000RR Fireblade</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            color: #e62e00;
+            margin-bottom: 5px;
+        }
+
+        .price {
+            font-size: 32px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        /* --- Основна секція (Галерея + Кнопки + Контакти) --- */
+        .top-section {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Галерея */
+        .gallery-block {
+            flex: 2; /* Займає більшу частину ширини */
+        }
+
+        .main-photo {
+            width: 100%;
+            height: 450px;
+            background-color: #eee;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .thumbnails {
+            display: flex;
+            gap: 10px;
+        }
+
+        .thumbnail {
+            width: 80px;
+            height: 60px;
+            background-color: #ccc;
+            border-radius: 4px;
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .thumbnail img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Кнопки та Контакти */
+        .sidebar-actions {
+            flex: 1; /* Займає меншу частину ширини */
+        }
+
+        .actions-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .btn-action {
+            padding: 12px;
+            border: 2px solid #e62e00;
+            background-color: #fff;
+            color: #e62e00;
+            text-align: center;
+            cursor: pointer;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .btn-action:hover {
+            background-color: #e62e00;
+            color: white;
+        }
+
+        .contact-info {
+            background-color: #f8f8f8;
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+        }
+
+        .contact-info h4 {
+            color: #333;
+            margin-top: 0;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        .seller-phone {
+            font-size: 20px;
+            color: #e62e00;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        .contact-form-btn {
+            background-color: #333;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            margin-top: 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* --- Секції Опису та Характеристик --- */
+        .details-section {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+
+        .details-section h2 {
+            color: #e62e00;
+            border-bottom: 2px solid #e62e00;
+            padding-bottom: 5px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        .specs-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        .specs-table th, .specs-table td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+
+        .specs-table th {
+            width: 40%;
+            background-color: #f8f8f8;
+            font-weight: bold;
+        }
+        
+        /* Відео-огляд */
+        .video-review {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .video-review iframe {
+            width: 100%;
+            max-width: 800px;
+            height: 450px;
+            border: none;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <p style="font-size: 14px; color: #555;"><a href="/catalog" style="color: #e62e00; text-decoration: none;">Каталог</a> / Спортивні / Honda CBR1000RR</p>
+        
+        <h1>ИЖ Юпітер 5 (1997)</h1>
+        <div class="price">500$</div>
+
+        <div class="top-section">
+            
+            <div class="gallery-block">
+                <div class="main-photo">
+                    <img src="img/5c5e3067f99ac909dccc40acb30e51b5.jpg" alt="Головне фото Honda Fireblade">
+                </div>
+                <div class="thumbnails">
+                    <div class="thumbnail"><img src="img/5c5e3067f99ac909dccc40acb30e51b5.jpg" alt="Вигляд збоку"></div>
+                    <div class="thumbnail"><img src="img/5c5e3067f99ac909dccc40acb30e51b5.jpg" alt="Двигун"></div>
+                    <div class="thumbnail"><img src="img/5c5e3067f99ac909dccc40acb30e51b5.jpg" alt="Кокпіт"></div>
+                    <div class="thumbnail"><img src="img/5c5e3067f99ac909dccc40acb30e51b5.jpg" alt="Заднє колесо"></div>
+                </div>
+                
+            </div>
+
+            <div class="sidebar-actions">
+                
+                <div class="actions-buttons">
+                    <button class="btn-action">⭐ Додати до обраного</button>
+                    <button class="btn-action">📊 Додати до порівняння</button>
+                </div>
+
+                <div class="contact-info">
+                    <h4>Продавець: Іван Петренко</h4>
+                    <p style="color: #555;">Місто: Київ, Україна</p>
+                    <p class="seller-phone">+38 (067) XXX XX 77</p>
+                    <p style="font-size: 12px; color: #777;">Зателефонуйте або напишіть, щоб домовитись про перегляд.</p>
+                    <button class="contact-form-btn">Написати повідомлення продавцю</button>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="details-section">
+            
+            <h2>📃 Повний опис</h2>
+            <p>
+                Легендарний Їжак у ідеальному стані. Привезений з Німеччини, перший власник в Україні. Мотоцикл повністю обслужений, готовий до сезону. Без падінь, усі деталі оригінальні. Ідеальний вибір для треку та швидкісних поїздок. У комплекті йде спортивний вихлоп Akrapovič (повна система).
+            </p>
+            <p>
+                **Додаткове обладнання:** Захисні слайдери, короткі ручки гальма та зчеплення, LED-оптика.
+            </p>
+
+            <h2>⚙️ Технічні характеристики</h2>
+            <table class="specs-table">
+                <tr><th>Рік випуску</th><td>1997</td></tr>
+                <tr><th>Пробіг</th><td>8 500 км</td></tr>
+                <tr><th>Об'єм двигуна</th><td>350 см³</td></tr>
+                <tr><th>Потужність</th><td>27 к.с.</td></tr>
+                <tr><th>Тип двигуна</th><td>2-циліндровий, рядний</td></tr>
+                <tr><th>Коробка передач</th><td>Механічна, 5 швидкостей</td></tr>
+                <tr><th>Розхід палива</th><td>6.5 л/100 км</td></tr>
+                <tr><th>Колір</th><td>Червоний матовий</td></tr>
+            </table>
+
+            <h2>📚 Історія обслуговування та документи</h2>
+            <ul>
+                <li>Останнє ТО пройдено на 8 000 км (заміна масла, фільтрів, свічок).</li>
+                <li>Заміна гальмівних колодок 1500 км тому.</li>
+                <li>Повна сервісна книжка з відмітками, німецький бріф.</li>
+                <li>Мотоцикл знаходиться на гарантії до кінця року.</li>
+            </ul>
+
+        </div>
+    </div>
+
+    </body>
+</html>

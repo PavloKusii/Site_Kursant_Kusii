@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Про Нас - MotoDream</title>
+    <link rel="icon" type="image/x-icon" href="img/unnamed.jpg">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+            margin: 0;
+            padding-top: 60px; 
+        }
+        
+      
+        .header-placeholder {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 60px;
+            background-color: #333;
+            z-index: 999;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            color: white;
+            text-align: center;
+            line-height: 60px;
+            font-size: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #e62e00; 
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 36px;
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #e62e00;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .mission p {
+            font-size: 18px;
+            text-align: center;
+            font-style: italic;
+            color: #555;
+            padding: 15px;
+            background-color: #fff9f9;
+            border-left: 5px solid #e62e00;
+            margin-bottom: 30px;
+        }
+
+        .team-section {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .value-card {
+            background-color: #f8f8f8;
+            padding: 15px;
+            border-radius: 6px;
+            width: 28%;
+            min-width: 250px;
+            margin-bottom: 20px;
+            text-align: center;
+            border: 1px solid #eee;
+            transition: transform 0.3s;
+        }
+        
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .value-card h3 {
+            color: #e62e00;
+            margin-top: 0;
+        }
+
+        .contact-link {
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        .contact-link a {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #e62e00;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+
+        .contact-link a:hover {
+            background-color: #cc2800;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-placeholder">
+        MotoDream
+    </div>
+
+    <div class="container">
+        <h1>Наша Історія та Місія 🛠️</h1>
+
+        <section class="mission">
+            <p>
+                MotoSale був заснований з однією простою метою: **об'єднати пристрасних мотоциклістів** з найкращими двоколісними машинами на ринку. Ми не просто продаємо мотоцикли — ми продаємо свободу, швидкість та незабутні пригоди. 
+                Нашою місією є зробити процес купівлі та продажу максимально прозорим, безпечним та зручним для кожного.
+            </p>
+        </section>
+
+        <section class="story">
+            <h2>Хто ми такі?</h2>
+            <p>
+                Наша команда складається з ветеранів мотоспорту, досвідчених механіків та ентузіастів, які живуть дорогою. Ми знаємо кожен звук двигуна, кожну модель і кожен гвинт. Ми перетворили наше хобі на професію, щоб гарантувати, що кожен мотоцикл, представлений на нашому сайті, відповідає найвищим стандартам якості та безпеки.
+            </p>
+            <p>
+                Ми розпочали роботу у 2018 році як невеликий локальний дилер, але завдяки довірі клієнтів швидко зросли до однієї з провідних онлайн-платформ для продажу мотоциклів та запчастин в Україні.
+            </p>
+        </section>
+
+        <section class="values">
+            <h2>Наші цінності</h2>
+            <div class="team-section">
+                <div class="value-card">
+                    <h3>1. Пристрасть</h3>
+                    <p>Кожен член нашої команди є мотоциклістом. Ми розуміємо емоції, пов'язані з вибором ідеального байка.</p>
+                </div>
+                
+                <div class="value-card">
+                    <h3>2. Надійність</h3>
+                    <p>Ми забезпечуємо повну перевірку історії та технічного стану кожного транспортного засобу, розміщеного на MotoSale.</p>
+                </div>
+
+                <div class="value-card">
+                    <h3>3. Прозорість</h3>
+                    <p>Жодних прихованих комісій чи несподіваних витрат. Усі умови купівлі та продажу завжди відкриті та чесні.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="contact-link">
+            <p>Хочете дізнатися більше або маєте запитання?</p>
+            <a href="/contact">Зв'яжіться з нашою командою</a>
+        </div>
+    </div>
+    
+    </body>
+</html>

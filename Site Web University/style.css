@@ -1,0 +1,343 @@
+main {
+    width: 1440px;
+    height: 5000px;
+    margin: 0 auto;
+         overflow:hidden;
+       overflow-y:hidden;  /*для вертикального*/
+       overflow-x:hidden;  /*для горизонтального*/
+}
+.DIV_ITEM {
+    width: 1320px;
+    display: flex;
+    justify-self: center;
+}
+.cont1 {
+    display: block;
+    width: 20%;
+    height: 100%;
+    border: solid 2px ;
+    background-color: #f8f8f8;
+ 
+}
+.cont2 {
+    height: 100%;
+    width: 80%
+}
+.menu{
+  padding: 5px 30px;
+  cursor: pointer;
+  
+}
+
+.box_cont1 {
+    height: 120%;
+}
+.box_1 {
+    height: 200px;
+    width: 290px;
+}
+.Items  {
+    padding: 5px;
+    box-shadow: 10px 8px 3px rgb(22, 19, 19);
+    width: 100%;
+}
+
+.item {
+    display: flex;
+    padding: 10px;
+    width: 100%;
+    height: 220px;
+    border: solid 1px;
+    display: flex;
+    
+}
+.img_item {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.text {
+    width: 50%;
+    padding: 5px;
+}
+.line {
+    display: flex;
+}
+.img_e {
+    width: 50px;
+    height: 50px;
+}
+.box_2 {
+    height: 100%;
+
+}
+.box_Oblast {
+    display: block;
+    height: 40%;
+    border: solid 1px;
+}
+.h3 {
+    size: 50px;
+    padding: 10px;
+   
+    width: 50%;
+}
+.box_txt {
+    display: flex;
+}
+.bloklink {
+    height: 60px;
+    width: 80%;
+  
+}
+.bloklink_1 {
+    text-align: center;
+    padding: 10px;
+}
+.a_01 a.current {
+color: #ed1c5e;
+}
+button {
+    border-radius: 15%;
+}
+.blok_1 {
+    width: 260px;
+    height: 200px;
+}
+.blok1 {
+  display: block;
+  width: 50px;
+}
+.blok_2 {
+    margin-left: 10px;
+    width: 588px;
+}
+.box_sell {
+    display: flex;
+   
+}
+.sell {
+    color: rgb(30, 233, 8);
+    margin: 5px;
+}
+.misce {
+    display: flex;
+
+}
+.styled {
+
+  border: 0;
+  line-height: 2.5;
+  padding: 0 20px;
+  font-size: 1rem;
+  text-align: center;
+  color: #fff;
+  text-shadow: 1px 1px 1px #000;
+  border-radius: 10px;
+  background-color: rgba(220, 0, 0, 1);
+  background-image: linear-gradient(
+    to top left,
+    rgba(0, 0, 0, 0.2),
+    rgba(0, 0, 0, 0.2) 30%,
+    rgba(0, 0, 0, 0)
+  );
+  box-shadow:
+    inset 2px 2px 3px rgba(255, 255, 255, 0.6),
+    inset -2px -2px 3px rgba(0, 0, 0, 0.6);
+}
+
+.styled:hover {
+  background-color: rgba(255, 0, 0, 1);
+}
+
+.styled:active {
+  box-shadow:
+    inset -2px -2px 3px rgba(255, 255, 255, 0.6),
+    inset 2px 2px 3px rgba(0, 0, 0, 0.6);
+}
+.but {
+    padding-top: 99%;
+}
+.li_a {
+    text-decoration: none;
+}
+.current  {
+    text-decoration: none;
+}
+.filter-sidebar {
+    
+    width: 260px; 
+    
+  
+    padding: 15px;
+    background-color: #f8f8f8; 
+    border-right: 1px solid #ddd;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+
+.filter-sidebar h3 {
+    text-align: center;
+    color: #e62e00; 
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #eee;
+}
+
+
+.filter-group {
+    margin-bottom: 20px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+
+.filter-group input[type="text"],
+.filter-group input[type="number"],
+.filter-group select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Стиль для діапазону цін (два поля в одному рядку) */
+.price-range {
+    display: flex;
+    gap: 10px;
+}
+
+.price-range input {
+    width: 50%; /* Кожне поле займає половину доступної ширини */
+}
+
+/* Стилі для кнопок */
+.apply-button, .reset-button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.apply-button {
+    background-color: #e62e00;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.apply-button:hover {
+    background-color: #cc2800;
+}
+
+.reset-button {
+    background-color: #ccc;
+    color: #333;
+}
+
+.reset-button:hover {
+    background-color: #bbb;
+}
+.back-to-top{
+  position: fixed;
+  right: 10px;
+  bottom: 200px;
+  width: 50px;
+  height: 50px;
+  background-color: transparent;
+  border-radius: 50%;
+  background-color: #333;
+}
+.back-to-top:hover,
+.back-to-top:focus{
+   filter: brightness(1.5);
+   outline: none;
+   
+}
+.back-to-top::before,
+.back-to-top::after{
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.back-to-top::before{
+  width: 5px;
+  height: 25px;
+  border-top-left-radius: 3px;
+  border-top-right-radius: 3px;
+  background-color: #F58262;
+}
+.back-to-top::after{
+  width: 15px;
+  height: 15px;
+  transform: translate(-50%, -50%) rotate(45deg);
+  border-top: 5px solid #F58262;;
+  border-left: 5px solid #F58262;;
+}
+.blokkkkkkkkkkkk {
+    display: block;
+}
+ .sidebar-slider {
+    position: relative;
+    width: 100%;
+    max-width: 280px; /* адаптуй під ширину своєї панелі */
+    margin: 15px auto;
+    overflow: hidden;
+    border-radius: 8px;
+  }
+
+  .slider-container {
+    position: relative;
+  }
+
+  .slider-item {
+    display: none;
+    text-align: center;
+  }
+
+  .slider-item.active {
+    display: block;
+  }
+
+  .slider-item img {
+    
+    border-radius: 8px;
+  }
+
+  .slider-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.4);
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+  }
+
+  .slider-btn:hover {
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .prev-btn {
+    left: 5px;
+  }
+
+  .next-btn {
+    right: 5px;
+  }
