@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoDream</title>
+    <link rel="icon" type="image/x-icon" href="img/unnamed (1).jpg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body style='overflow-x:hidden;'>
+    <div class="container">
+         <header class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom"> <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none"> <svg class="bi me-2" width="40" height="32" aria-hidden="true"><use xlink:href="#bootstrap"></use></svg> <span class="fs-4">MOTO Dream</span> </a>
+         <ul class="nav nav-pills">
+             <li class="nav-item">
+                <a href="#" class="nav-link active" aria-current="page">Головна</a>
+            </li>
+             <li class="nav-item"><a href="indexvhod.html" class="nav-link">Увійти</a>
+            </li>
+             <li class="nav-item"><a href="indexcont.html" class="nav-link">Зареєструватися</a>
+            </li>
+             <li class="nav-item"><a href="indexpro.html" class="nav-link">Про Нас</a>
+            </li>
+         </ul> 
+            </header>
+    </div>
+            <div class="DIV_ITEM">
+                <div class="cont1">
+                    <ul class="menu-main">
+                <li><a  href="index.html" class="current">
+                    <h2 class="li_a">Головна</h2>
+                </a></li>
+                
+                <li><a  href="index2.html" class="current" >
+                    <h2 class="li_a">Мотоцикли </h2>
+                </a></li>
+               
+                <li><a  href="index4.html" class="current">
+                    <h2 class="li_a">Мопеди</h2>
+                </a></li>
+               
+                <li><a  href="index3.html" class="current">
+                    <h2 class="li_a">Скутера</h2>
+                </a></li>
+              </ul>
+                    <div class="box_cont1">
+
+                    </div>
+                    <aside class="filter-sidebar">
+                    <h3>🔍 Фільтри Мотоциклів</h3>
+    
+                    <form class="filter-form">
+        
+        <div class="filter-group">
+            <label for="keyword">Пошук за ключовим словом</label>
+            <input type="text" id="keyword" name="keyword" placeholder="Модель, марка...">
+        </div>
+
+        <div class="filter-group">
+            <label for="brand">Марка</label>
+            <select id="brand" name="brand">
+                <option value="">Усі марки</option>
+                <option value="honda">Honda</option>
+                <option value="yamaha">Yamaha</option>
+                <option value="kawasaki">Kawasaki</option>
+                <option value="bmw">BMW</option>
+            </select>
+        </div>
+        
+        <div class="filter-group">
+            <label for="price-min">Ціна (від - до)</label>
+            <div class="price-range">
+                <input type="number" id="price-min" name="price-min" placeholder="мін. $">
+                <input type="number" id="price-max" name="price-max" placeholder="макс. $">
+            </div>
+        </div>
+
+        <div class="filter-group">
+            <label for="new_used">Стан</label>
+            <div class="checkbox-group">
+                <input type="checkbox" id="new" name="condition" value="new">
+                <label for="new">Новий</label><br>
+                <input type="checkbox" id="used" name="condition" value="used">
+                <label for="used">Вживаний</label>
+            </div>
+        </div>
+        
+        <button type="submit" class="apply-button">Застосувати фільтри</button>
+        <button type="reset" class="reset-button">Скинути</button>
+
+    </form>
+</aside>
+<div class="sidebar-slider">
+  <div class="slider-container">
+    <div class="slider-item active">
+      <img class="img_item" src="img/iJ122.jpg" alt="Фото 1">
+    </div>
+    <div class="slider-item">
+      <img class="img_item" src="img/Jawa.jpg" alt="Фото 2">
+    </div>
+    <div class="slider-item">
+      <img class="img_item" src="img/Mincikjpg.jpg" alt="Фото 3">
+    </div>
+
+    <button class="slider-btn prev-btn">&#10094;</button>
+    <button class="slider-btn next-btn">&#10095;</button>
+  </div>
+</div>
+<script>
+  
+  (function() {
+    const slides = document.querySelectorAll('.sidebar-slider .slider-item');
+    const prev = document.querySelector('.sidebar-slider .prev-btn');
+    const next = document.querySelector('.sidebar-slider .next-btn');
+    let index = 0;
+
+    function showSlide(n) {
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[n].classList.add('active');
+    }
+
+    prev.addEventListener('click', () => {
+      index = (index - 1 + slides.length) % slides.length;
+      showSlide(index);
+    });
+
+    next.addEventListener('click', () => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    });
+
+    
+    setInterval(() => {
+      index = (index + 1) % slides.length;
+      showSlide(index);
+    }, 4000);
+  })();
+</script>
+
+
+
+                </div>
+                    <div class="cont2">
+                            <div class="Items">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/5c5e3067f99ac909dccc40acb30e51b5.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                            ИЖ Юрітер 5
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            300$
+                                           </h4>
+                                            <h4 class="sell">
+                                                15500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <a href="indexitem.html">
+                                                            <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                        </a>
+                                                        
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+                             <div class="Items">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/Alpajpg.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                           Альфа форте
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            200$
+                                           </h4>
+                                            <h4 class="sell">
+                                                8500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область c.Бартатів
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+                             <div class="Items">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/Jawa.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                            Ява  368
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            1300$
+                                           </h4>
+                                            <h4 class="sell">
+                                                15500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область Судова Вишння
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+                            <div class="Items">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/honda24.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                        Хонда 24
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            130$
+                                           </h4>
+                                            <h4 class="sell">
+                                                9000 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область Судова Вишння
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+                            <div class="Items">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/eb483e62fe86b9ae14c2481218de100c.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                           Дніпро 10-36 Кастом класік
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            200$
+                                           </h4>
+                                            <h4 class="sell">
+                                                8500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область c.Бартатів
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                <a href="#" class="back-to-top"></a>
+                            </div>
+                            <div class="Items hidden">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/dnipro.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                           Дніпро 10-36 Кастом класік
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            200$
+                                           </h4>
+                                            <h4 class="sell">
+                                                8500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область c.Бартатів
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+                            <div class="Items hidden">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/iJ122.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                           ИЖ Юпітер 5
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            500$
+                                           </h4>
+                                            <h4 class="sell">
+                                                20500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область c.Бартатів
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+                            <div class="Items hidden">
+                                <div class="item">
+                                    <div class="blok_1">
+                                        <img class="img_item" src="img/150.jpg" alt="">
+                                    </div>
+                                    <div class="blok_2">
+                                        <div class="box_txt">
+                                        <h3>
+                                           Скутер 150
+                                        </h3>
+                                    </div>
+                                        <div class="box_txt1">
+                                            <h6>
+                                                4-те покоління
+                                            </h6>
+                                        </div>
+                                        <div class="box_sell">
+                                           <h4 class="sell">
+                                            300$
+                                           </h4>
+                                            <h4 class="sell">
+                                                9500 грн
+                                            </h4>
+                                        </div>
+                                            <div class="div_img">
+                                                <img class="img_e" src="img/c2d1cab4-2799-4e4f-8969-5b9e228ce0cf.png" alt="">
+                                                <img class="img_e" src="img/cfc151b2-ae0d-47d0-9863-05e69238d9c8.png" alt="">
+                                            </div>
+                                                <div class="misce">
+                                                    <h5 >
+                                                        Львівська Область c.Бартатів
+                                                    </h5>
+                                                </div>   
+                                                
+
+                                    </div>
+                                    <div class="blok_3">
+                                                    <div class="but">
+                                                        <button class="favorite styled" type="button">Дізнатися Більше</button>
+                                                    </div>
+                                                        
+                                                </div> 
+                                    
+                                </div>
+                            </div>
+<Style>
+    .hidden {
+      display: none;
+    }
+
+    .show-more-btn {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .show-more-btn:hover {
+      background-color: #0056b3;
+    }
+</Style>
+
+
+
+
+                            <button class="show-more-btn" id="showMoreBtn">Показати ще</button>
+
+  <script>
+    const showMoreBtn = document.getElementById('showMoreBtn');
+    const hiddenProducts = document.querySelectorAll('.Items.hidden');
+
+    showMoreBtn.addEventListener('click', () => {
+      hiddenProducts.forEach(product => product.classList.remove('hidden'));
+      showMoreBtn.style.display = 'none'; 
+    });
+  </script>
+                    
+
+
+                            
+                            
+                            
+                            <div class="bloklink">
+                                <div class="pagination-container">
+    <a href="index.html" class="page-link disabled">« Попередня</a>
+    
+    <div class="page-numbers">
+        <a href="index.html" class="page-link active">1</a>
+        <a href="index2.html" class="page-link">2</a>
+        <a href="index3.html" class="page-link">3</a>
+        <span class="ellipsis">...</span>
+        <a href="#" class="page-link">10</a>
+    </div>
+
+    <a href="index2.html" class="page-link">Наступна »</a>
+</div>
+
+<style>
+    
+    .pagination-container {
+        display: flex;
+        justify-content: center; 
+        align-items: center;
+        margin: 30px 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .page-link {
+        text-decoration: none;
+        color: #333;
+        padding: 8px 12px;
+        margin: 0 4px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        transition: all 0.3s;
+        background-color: #fff;
+    }
+
+    .page-link:hover:not(.active):not(.disabled) {
+        background-color: #f0f0f0;
+        border-color: #aaa;
+    }
+
+   
+    .page-link.active {
+        background-color: #e62e00; 
+        color: white;
+        border-color: #e62e00;
+        pointer-events: none; 
+    }
+
+
+    .page-link.disabled {
+        color: #ccc;
+        cursor: not-allowed;
+        background-color: #fafafa;
+    }
+
+    .page-numbers {
+        display: flex;
+        margin: 0 10px;
+    }
+
+    .ellipsis {
+        padding: 8px 0;
+        color: #777;
+        margin: 0 5px;
+    }
+</style>
+                                
+                            </div>
+                    </div>
+                    
+            </div>
+                <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3 class="footer-logo">🏍️ Motodream</h3>
+      <p>Все для справжніх фанатів двоколісної свободи. Якісні мотоцикли, запчастини та екіпірування.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Контакти</h4>
+      <p>📍 м. Львів, вул. Городоцька 15</p>
+      <p>📞 <a href="tel:+380987654321">+38 (098) 765-43-21</a></p>
+      <p>✉️ <a href="mailto:info@motodream.ua">info@motodream.ua</a></p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Швидкі посилання</h4>
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="#catalog">Каталог</a></li>
+        <li><a href="indexpro.html">Про нас</a></li>
+        <li><a href="indexcont.html">Контакти</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Ми в соцмережах</h4>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram">Інстаграм</a>
+        <a href="#" aria-label="Facebook">Фейсбук</a>
+        <a href="#" aria-label="YouTube">Ютуб</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Motodream. Усі права захищено.</p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: #111;
+    color: #eee;
+    padding: 40px 20px 20px;
+    font-family: Arial, sans-serif;
+  }
+
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-section {
+    flex: 1 1 220px;
+  }
+
+  .footer-logo {
+    font-size: 22px;
+    color: #ffcc00;
+    margin-bottom: 10px;
+  }
+
+  .footer-section h4 {
+    margin-bottom: 10px;
+    color: #ffcc00;
+  }
+
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .footer-section ul li {
+    margin-bottom: 6px;
+  }
+
+  .footer-section a {
+    color: #eee;
+    text-decoration: none;
+  }
+
+  .footer-section a:hover {
+    color: #ffcc00;
+  }
+
+  .social-icons a {
+    font-size: 22px;
+    margin-right: 10px;
+    color: #eee;
+    text-decoration: none;
+  }
+
+  .social-icons a:hover {
+    color: #ffcc00;
+  }
+
+  .footer-bottom {
+    text-align: center;
+    margin-top: 20px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    font-size: 14px;
+  }
+
+  @media (max-width: 768px) {
+    .footer-container {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+</style>
+</body>
+</html>
